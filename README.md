@@ -1,4 +1,4 @@
-<!--
+
 # 🧭 tezzAgent — Unified Support Dashboard
 
 tezzAgent is an open source project designed to help customer support teams manage all customer inquiries from multiple communication channels in a single, unified dashboard.  
@@ -83,4 +83,3 @@ This project is licensed under the MIT License.
 ---
 
 📝 This project is part of an open source learning journey — contributions, feedback, and stars are always appreciated!
--->
